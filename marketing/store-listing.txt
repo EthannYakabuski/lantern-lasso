@@ -1,0 +1,33 @@
+Title: Lantern Lasso
+Short description: Circle matching fireflies and bring a sleeping woodland to light.
+Category: Game / Arcade
+Suggested tags: Casual, Single player, Stylized, Offline, Nature
+Default language: English (United States)
+
+Long description:
+A sleeping woodland. A handful of fireflies. One beautiful loop.
+
+In Lantern Lasso, your finger becomes a ribbon of light. Circle matching fireflies, close the loop and watch their glow burst into a satisfying chain. Golden circles, mint triangles and lavender diamonds make each group easy to recognize. Just leave those prickly thorn moths outside.
+
+Wander through 36 glades across six chapters, from the first warm glow of dusk to the colours of Aurora Grove. Learn with gentle opening stages, then weave through shifting patterns, wandering moths and woodland breezes. Chase three-star finishes or enjoy a calmer pace with slower firefly motion.
+
+Return for a fresh daily glade, collect your keeper's gift and complete a gathering goal. Spend earned dew on longer twilight, wider loops and better rewards. Raise your keeper level, fill a field journal of 20 achievements, and set a new personal record in Midnight's two-minute gathering challenge.
+
+One finger. A little patience. A lovely burst of light.
+
+Features:
+- Draw-and-release controls with live loop feedback.
+- 36 glades, daily seeded challenge and Midnight score mode.
+- Local progress, keeper upgrades and daily rewards.
+- Distinct colours and shapes plus calmer motion and sound options.
+- Illustrated forest scenery, soft original music and Kenney effects.
+
+This development prototype uses test ads. Optional rewarded continuation is offered after a failed round; ordinary retries remain free. Menu banners and occasional between-round interstitials are kept outside active gathering. Google Play Games production configuration remains pending. Gameplay and local records work offline; advertisements and online services need connectivity when configured.
+
+Webpage selling cards:
+Find one perfect loop: Guide a ribbon around matching lights and release for an immediate burst of colour.
+Wake the woodland: Follow 36 glades from the first spark to Aurora Grove.
+Make the light last: Upgrade your keeper kit, return for daily glades and build a glowing field journal.
+
+Store preparation notes:
+Confirm the final content rating, Ads declaration, Data Safety answers and privacy-policy URL against the owner's production configuration before submission. Suggested tags are proposals; select only those available and applicable in the Console. No store listing has been submitted.

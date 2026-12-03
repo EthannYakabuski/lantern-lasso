@@ -1,0 +1,20 @@
+First Light,Light your first glade.,False,,Revealed,5,1
+Six Lanterns,Complete six different campaign glades.,False,,Revealed,20,2
+Woodland Keeper,Complete all 36 campaign glades.,False,,Revealed,100,3
+Little Gathering,Gather 40 fireflies across finished rounds.,True,40,Revealed,10,4
+Golden Hundred,Gather 100 fireflies across finished rounds.,True,100,Revealed,20,5
+Night of Lights,Gather 1000 fireflies across finished rounds.,True,1000,Revealed,75,6
+Circle Maker,Close 25 successful loops.,True,25,Revealed,15,7
+Silken Habit,Close 250 successful loops.,True,250,Revealed,50,8
+Perfect Circle,Gather four fireflies in a single loop.,False,,Revealed,10,9
+Chain Reaction,Reach a chain of five loops in one round.,False,,Revealed,20,10
+Ribbon of Light,Reach a chain of twelve loops in one round.,False,,Revealed,50,11
+Gentle Hands,Win five rounds without catching a thorn moth.,True,5,Revealed,20,12
+Three Little Stars,Earn three stars in one campaign glade.,False,,Revealed,10,13
+Constellation,Earn 72 campaign stars.,False,,Revealed,75,14
+Well Equipped,Purchase five keeper upgrades.,True,5,Revealed,25,15
+Keeper Apprentice,Reach keeper level five.,False,,Revealed,30,16
+Keeper Master,Earn 5000 keeper experience.,True,5000,Revealed,75,17
+Daily Spark,Complete a daily glade.,False,,Revealed,10,18
+Seven Evenings,Complete daily glades on seven dates.,True,7,Revealed,50,19
+Midnight Magic,Score 5000 in one Midnight run.,False,,Revealed,75,20

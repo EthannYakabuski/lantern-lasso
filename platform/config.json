@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "admob": {
+    "test_mode": true,
+    "app_id": "ca-app-pub-3940256099942544~3347511713",
+    "banner_unit_id": "",
+    "interstitial_unit_id": "",
+    "rewarded_unit_id": "",
+    "tag_for_under_age_of_consent": false
+  },
+  "play_games": {
+    "enabled": false,
+    "game_id": "",
+    "achievements": {
+      "first_light": "",
+      "six_lanterns": "",
+      "woodland_keeper": "",
+      "little_gathering": "",
+      "golden_hundred": "",
+      "night_of_lights": "",
+      "circle_maker": "",
+      "silken_habit": "",
+      "perfect_circle": "",
+      "chain_reaction": "",
+      "ribbon_of_light": "",
+      "gentle_hands": "",
+      "three_little_stars": "",
+      "constellation": "",
+      "well_equipped": "",
+      "keeper_apprentice": "",
+      "keeper_master": "",
+      "daily_spark": "",
+      "seven_evenings": "",
+      "midnight_magic": ""
+    },
+    "leaderboards": {
+      "woodland_stars": "",
+      "midnight_light": "",
+      "keeper_experience": ""
+    }
+  }
+}

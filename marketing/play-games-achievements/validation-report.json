@@ -1,0 +1,185 @@
+{
+  "result": "PASS - local static validation only",
+  "achievement_count": 20,
+  "entry_count": 22,
+  "total_points": 745,
+  "points_reserved": 1255,
+  "default_locale": "en-US",
+  "localization_rows": 0,
+  "zip_bytes": 1718907,
+  "zip_sha256": "109f80c264d0336d9f2b9c352fee4637076bfeb74ac19250014595fd9e81fe5b",
+  "console_upload_performed": false,
+  "console_acceptance_verified": false,
+  "files": [
+    {
+      "name": "AchievementsIconsMappings.csv",
+      "bytes": 690,
+      "sha256": "d617faabddccf7ad662dfb9b02052b56f0e29db7cd987f68401eeb2091fc6412"
+    },
+    {
+      "name": "AchievementsMetadata.csv",
+      "bytes": 1461,
+      "sha256": "a87d241ef3d94f5aa8d62a425a2a09cd37b032c5e3f46c01c9297decf8340db1"
+    },
+    {
+      "name": "chain_reaction.png",
+      "bytes": 83738,
+      "sha256": "06b264f3838ee4cf6aa4d3099587bd7e166fb8d87a85e23fe5c07812d2bc7eae",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "circle_maker.png",
+      "bytes": 86203,
+      "sha256": "e3f57634d9e6a82f8d6f0eaa48d012dce03d4bba80b279ad718ade0da70c4d5d",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "constellation.png",
+      "bytes": 86649,
+      "sha256": "dc569167f653a844132384f2c266a078289794ef1c3be65187b99ca69dc02a54",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "daily_spark.png",
+      "bytes": 87803,
+      "sha256": "d5b3a06f1c7a4ef1ce18df6e7856edd2998396f69f3a4c14e1b59fb91335a71e",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "first_light.png",
+      "bytes": 82912,
+      "sha256": "b22a0ac9709173f69ac821b681a457d918b748539eb651e9ab55cd082dd60406",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "gentle_hands.png",
+      "bytes": 85347,
+      "sha256": "81719d8cdea64d0d1a8a423d23f39eb51b2f558ecfd3c761eae2ad13bae1dd00",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "golden_hundred.png",
+      "bytes": 83881,
+      "sha256": "bf2e1c4dd0a1816ace14fe85063dfd37f15a370aab027d4f08cef7f97424712b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "keeper_apprentice.png",
+      "bytes": 87246,
+      "sha256": "8b5980ba928685a148f3cf6b3bba04c7be135de125bdf504dacd3356dbd884c7",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "keeper_master.png",
+      "bytes": 85266,
+      "sha256": "ecb42a1a0dbd9fa2644fa3b600fa69b716e54bfd2a3d1fccb040ce305f5ab322",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "little_gathering.png",
+      "bytes": 85941,
+      "sha256": "1ece9eefb6a75181b8ec7374fce0a4016dbcf5a44bec9d9dcf46cb5effb1b2ec",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "midnight_magic.png",
+      "bytes": 88291,
+      "sha256": "5f03475c6591dec4b4a8168a4e8aba85d9bae9dae3295d3c4a8d9e02a20287d4",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "night_of_lights.png",
+      "bytes": 86550,
+      "sha256": "556c8d21b598cd84a7ee9e302cccf53df4c07adf0ef78a25839e4a283498100b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "perfect_circle.png",
+      "bytes": 82293,
+      "sha256": "52705dba7655b21d0a6727e526cb02dd3b82db343e32de11162c8328077687b9",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "ribbon_of_light.png",
+      "bytes": 84493,
+      "sha256": "e25de6196e91bb9cec5157dc2ccefc1c034dfb0b87e06334e41035decc43990a",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "seven_evenings.png",
+      "bytes": 87540,
+      "sha256": "a0dfa9d79c769196fedadfec50a833252cf89185ef4873074fd5f48ffd612d59",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "silken_habit.png",
+      "bytes": 86832,
+      "sha256": "3b34e35afbcb7e4a99b947479be2ba9197d604a9b66c86fdcfccabc46aced88b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "six_lanterns.png",
+      "bytes": 85269,
+      "sha256": "6ca55b8b4ac15d7c965663db6f0da780ef575d4acfd65246fc3a6181e092c8cb",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "three_little_stars.png",
+      "bytes": 84264,
+      "sha256": "8a0d37ebab5c8eea648e5cea815e53caadd2ca5f42cf020b874b311094ef7f4b",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "well_equipped.png",
+      "bytes": 87485,
+      "sha256": "fcab0dc7b865152dd2fbf09f15a4ba66764c9486b76c380f50e74c71eaaa0284",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "name": "woodland_keeper.png",
+      "bytes": 86243,
+      "sha256": "2730ca3344f326d4cf886388be5386922589b08a8254b05f2ba2021791f8816c",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "deterministic_rebuild_verified": true,
+  "standard_achievements": 11,
+  "incremental_achievements": 9,
+  "checked_at_utc": "2026-12-03T18:40:06.830739+00:00",
+  "catalog_sha256": "c4fafadd99d380b75fd4403a5725af906c9a3741e8feb8c994edd60d32c30a31",
+  "sources_checked_date": "2026-12-03",
+  "official_sources": [
+    "https://developer.android.com/games/pgs/integrate-achievements#zip-file-guidelines",
+    "https://developer.android.com/games/pgs/achievements#points_and_experience_points",
+    "https://support.google.com/googleplay/android-developer/answer/2990418?hl=en"
+  ],
+  "schema_convention": "Owner-confirmed Beacon plural IconsMappings",
+  "reference_archive_sha256": "856729c69788cb15340513ee3e911697d1485b66681646e4e5ce860ad3a9db5f",
+  "points_and_states_status": "Proposed catalog values preserved; owner review before Console import",
+  "archive_compression": "Stored entries; original PNG compression retained; zlib-version-independent ZIP generation",
+  "conservative_limits": {
+    "each_file_bytes_exclusive": 1000000,
+    "zip_bytes_exclusive": 200000000,
+    "max_files": 202
+  }
+}

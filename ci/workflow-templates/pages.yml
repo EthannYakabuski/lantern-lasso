@@ -1,0 +1,30 @@
+name: Optional Pages deployment
+on: workflow_dispatch
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  build:
+    if: vars.PAGES_DEPLOY_ENABLED == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python tools/install_ci_godot.py "$RUNNER_TEMP/lantern-godot"
+          echo "GODOT=$RUNNER_TEMP/lantern-godot/Godot_v4.5.1-stable_linux.x86_64" >> "$GITHUB_ENV"
+      - run: |
+          python tools/build.py Web
+          python tools/assemble_review.py
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    environment: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4

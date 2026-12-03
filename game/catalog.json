@@ -1,0 +1,252 @@
+{
+  "schema": 1,
+  "points_status": "Proposed prototype points. Not imported to Play Console.",
+  "achievements": [
+    {
+      "id": "first_light",
+      "name": "First Light",
+      "description": "Light your first glade.",
+      "metric": "wins",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 5
+    },
+    {
+      "id": "six_lanterns",
+      "name": "Six Lanterns",
+      "description": "Complete six different campaign glades.",
+      "metric": "campaign",
+      "threshold": 6,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "woodland_keeper",
+      "name": "Woodland Keeper",
+      "description": "Complete all 36 campaign glades.",
+      "metric": "campaign",
+      "threshold": 36,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 100
+    },
+    {
+      "id": "little_gathering",
+      "name": "Little Gathering",
+      "description": "Gather 40 fireflies across finished rounds.",
+      "metric": "catches",
+      "threshold": 40,
+      "type": "INCREMENTAL",
+      "steps": 40,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "golden_hundred",
+      "name": "Golden Hundred",
+      "description": "Gather 100 fireflies across finished rounds.",
+      "metric": "catches",
+      "threshold": 100,
+      "type": "INCREMENTAL",
+      "steps": 100,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "night_of_lights",
+      "name": "Night of Lights",
+      "description": "Gather 1000 fireflies across finished rounds.",
+      "metric": "catches",
+      "threshold": 1000,
+      "type": "INCREMENTAL",
+      "steps": 1000,
+      "revealed": true,
+      "points": 75
+    },
+    {
+      "id": "circle_maker",
+      "name": "Circle Maker",
+      "description": "Close 25 successful loops.",
+      "metric": "loops",
+      "threshold": 25,
+      "type": "INCREMENTAL",
+      "steps": 25,
+      "revealed": true,
+      "points": 15
+    },
+    {
+      "id": "silken_habit",
+      "name": "Silken Habit",
+      "description": "Close 250 successful loops.",
+      "metric": "loops",
+      "threshold": 250,
+      "type": "INCREMENTAL",
+      "steps": 250,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "perfect_circle",
+      "name": "Perfect Circle",
+      "description": "Gather four fireflies in a single loop.",
+      "metric": "best_group",
+      "threshold": 4,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "chain_reaction",
+      "name": "Chain Reaction",
+      "description": "Reach a chain of five loops in one round.",
+      "metric": "best_combo",
+      "threshold": 5,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "ribbon_of_light",
+      "name": "Ribbon of Light",
+      "description": "Reach a chain of twelve loops in one round.",
+      "metric": "best_combo",
+      "threshold": 12,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "gentle_hands",
+      "name": "Gentle Hands",
+      "description": "Win five rounds without catching a thorn moth.",
+      "metric": "clean",
+      "threshold": 5,
+      "type": "INCREMENTAL",
+      "steps": 5,
+      "revealed": true,
+      "points": 20
+    },
+    {
+      "id": "three_little_stars",
+      "name": "Three Little Stars",
+      "description": "Earn three stars in one campaign glade.",
+      "metric": "perfect",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "constellation",
+      "name": "Constellation",
+      "description": "Earn 72 campaign stars.",
+      "metric": "total_stars",
+      "threshold": 72,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 75
+    },
+    {
+      "id": "well_equipped",
+      "name": "Well Equipped",
+      "description": "Purchase five keeper upgrades.",
+      "metric": "upgrades",
+      "threshold": 5,
+      "type": "INCREMENTAL",
+      "steps": 5,
+      "revealed": true,
+      "points": 25
+    },
+    {
+      "id": "keeper_apprentice",
+      "name": "Keeper Apprentice",
+      "description": "Reach keeper level five.",
+      "metric": "level",
+      "threshold": 5,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 30
+    },
+    {
+      "id": "keeper_master",
+      "name": "Keeper Master",
+      "description": "Earn 5000 keeper experience.",
+      "metric": "xp",
+      "threshold": 5000,
+      "type": "INCREMENTAL",
+      "steps": 5000,
+      "revealed": true,
+      "points": 75
+    },
+    {
+      "id": "daily_spark",
+      "name": "Daily Spark",
+      "description": "Complete a daily glade.",
+      "metric": "daily",
+      "threshold": 1,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 10
+    },
+    {
+      "id": "seven_evenings",
+      "name": "Seven Evenings",
+      "description": "Complete daily glades on seven dates.",
+      "metric": "daily",
+      "threshold": 7,
+      "type": "INCREMENTAL",
+      "steps": 7,
+      "revealed": true,
+      "points": 50
+    },
+    {
+      "id": "midnight_magic",
+      "name": "Midnight Magic",
+      "description": "Score 5000 in one Midnight run.",
+      "metric": "endless_best",
+      "threshold": 5000,
+      "type": "STANDARD",
+      "steps": 0,
+      "revealed": true,
+      "points": 75
+    }
+  ],
+  "leaderboards": [
+    {
+      "id": "woodland_stars",
+      "name": "Woodland Stars",
+      "description": "Total best campaign stars out of 108.",
+      "metric": "total_stars",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    },
+    {
+      "id": "midnight_light",
+      "name": "Midnight Light",
+      "description": "Best score in one Midnight run.",
+      "metric": "endless_best",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    },
+    {
+      "id": "keeper_experience",
+      "name": "Keeper Experience",
+      "description": "Lifetime keeper experience.",
+      "metric": "xp",
+      "order": "LARGER_IS_BETTER",
+      "format": "NUMERIC"
+    }
+  ]
+}

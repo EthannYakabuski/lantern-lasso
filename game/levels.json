@@ -1,0 +1,542 @@
+[
+  {
+    "id": 1,
+    "name": "A Spark at Dusk",
+    "chapter": "First Glow",
+    "seed": 128219,
+    "targets": [
+      8,
+      0,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.48,
+    "wind": false
+  },
+  {
+    "id": 2,
+    "name": "Two Little Lights",
+    "chapter": "First Glow",
+    "seed": 136138,
+    "targets": [
+      8,
+      0,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.505,
+    "wind": false
+  },
+  {
+    "id": 3,
+    "name": "The Golden Clearing",
+    "chapter": "First Glow",
+    "seed": 144057,
+    "targets": [
+      12,
+      0,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.53,
+    "wind": false
+  },
+  {
+    "id": 4,
+    "name": "Mint Among Moss",
+    "chapter": "First Glow",
+    "seed": 151976,
+    "targets": [
+      12,
+      12,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.5549999999999999,
+    "wind": false
+  },
+  {
+    "id": 5,
+    "name": "A Gentle Duet",
+    "chapter": "First Glow",
+    "seed": 159895,
+    "targets": [
+      16,
+      16,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.58,
+    "wind": false
+  },
+  {
+    "id": 6,
+    "name": "Lantern on the Path",
+    "chapter": "First Glow",
+    "seed": 167814,
+    "targets": [
+      16,
+      16,
+      0
+    ],
+    "seconds": 80,
+    "moths": 0,
+    "speed": 0.605,
+    "wind": false
+  },
+  {
+    "id": 7,
+    "name": "The Thorn Visitor",
+    "chapter": "Moss Hollow",
+    "seed": 175733,
+    "targets": [
+      12,
+      12,
+      0
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.63,
+    "wind": false
+  },
+  {
+    "id": 8,
+    "name": "A Circle of Friends",
+    "chapter": "Moss Hollow",
+    "seed": 183652,
+    "targets": [
+      12,
+      12,
+      0
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.655,
+    "wind": false
+  },
+  {
+    "id": 9,
+    "name": "Across the Ferns",
+    "chapter": "Moss Hollow",
+    "seed": 191571,
+    "targets": [
+      16,
+      16,
+      0
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.68,
+    "wind": false
+  },
+  {
+    "id": 10,
+    "name": "Three Colours Home",
+    "chapter": "Moss Hollow",
+    "seed": 199490,
+    "targets": [
+      16,
+      16,
+      16
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.7050000000000001,
+    "wind": false
+  },
+  {
+    "id": 11,
+    "name": "Under the Old Oak",
+    "chapter": "Moss Hollow",
+    "seed": 207409,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.73,
+    "wind": false
+  },
+  {
+    "id": 12,
+    "name": "Hollow Celebration",
+    "chapter": "Moss Hollow",
+    "seed": 215328,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 90,
+    "moths": 1,
+    "speed": 0.755,
+    "wind": false
+  },
+  {
+    "id": 13,
+    "name": "A Breeze Arrives",
+    "chapter": "Fernfall",
+    "seed": 223247,
+    "targets": [
+      16,
+      16,
+      16
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.78,
+    "wind": true
+  },
+  {
+    "id": 14,
+    "name": "Thread the Gap",
+    "chapter": "Fernfall",
+    "seed": 231166,
+    "targets": [
+      16,
+      16,
+      16
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.805,
+    "wind": true
+  },
+  {
+    "id": 15,
+    "name": "The Dancing Pair",
+    "chapter": "Fernfall",
+    "seed": 239085,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.8300000000000001,
+    "wind": true
+  },
+  {
+    "id": 16,
+    "name": "Bright Little Islands",
+    "chapter": "Fernfall",
+    "seed": 247004,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.855,
+    "wind": true
+  },
+  {
+    "id": 17,
+    "name": "Twilight Chorus",
+    "chapter": "Fernfall",
+    "seed": 254923,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.88,
+    "wind": true
+  },
+  {
+    "id": 18,
+    "name": "Fernfall Festival",
+    "chapter": "Fernfall",
+    "seed": 262842,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 100,
+    "moths": 2,
+    "speed": 0.905,
+    "wind": true
+  },
+  {
+    "id": 19,
+    "name": "Moonlit Diamonds",
+    "chapter": "Moon Orchard",
+    "seed": 270761,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 0.9299999999999999,
+    "wind": true
+  },
+  {
+    "id": 20,
+    "name": "Silver Wing Waltz",
+    "chapter": "Moon Orchard",
+    "seed": 278680,
+    "targets": [
+      20,
+      20,
+      20
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 0.955,
+    "wind": true
+  },
+  {
+    "id": 21,
+    "name": "The Orchard Gate",
+    "chapter": "Moon Orchard",
+    "seed": 286599,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 0.98,
+    "wind": true
+  },
+  {
+    "id": 22,
+    "name": "Around the Watchers",
+    "chapter": "Moon Orchard",
+    "seed": 294518,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 1.005,
+    "wind": true
+  },
+  {
+    "id": 23,
+    "name": "Moonrise Gathering",
+    "chapter": "Moon Orchard",
+    "seed": 302437,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 1.03,
+    "wind": true
+  },
+  {
+    "id": 24,
+    "name": "The Orchard Wakes",
+    "chapter": "Moon Orchard",
+    "seed": 310356,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 110,
+    "moths": 2,
+    "speed": 1.055,
+    "wind": true
+  },
+  {
+    "id": 25,
+    "name": "Rain on the Leaves",
+    "chapter": "Silver Rain",
+    "seed": 318275,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.08,
+    "wind": true
+  },
+  {
+    "id": 26,
+    "name": "Under Three Shadows",
+    "chapter": "Silver Rain",
+    "seed": 326194,
+    "targets": [
+      24,
+      24,
+      24
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.105,
+    "wind": true
+  },
+  {
+    "id": 27,
+    "name": "A Pocket of Warmth",
+    "chapter": "Silver Rain",
+    "seed": 334113,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.1300000000000001,
+    "wind": true
+  },
+  {
+    "id": 28,
+    "name": "The Patient Keeper",
+    "chapter": "Silver Rain",
+    "seed": 342032,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.155,
+    "wind": true
+  },
+  {
+    "id": 29,
+    "name": "Midnight Lanterns",
+    "chapter": "Silver Rain",
+    "seed": 349951,
+    "targets": [
+      32,
+      32,
+      32
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.1800000000000002,
+    "wind": true
+  },
+  {
+    "id": 30,
+    "name": "Shelter in the Storm",
+    "chapter": "Silver Rain",
+    "seed": 357870,
+    "targets": [
+      32,
+      32,
+      32
+    ],
+    "seconds": 120,
+    "moths": 3,
+    "speed": 1.205,
+    "wind": true
+  },
+  {
+    "id": 31,
+    "name": "Aurora Invitation",
+    "chapter": "Aurora Grove",
+    "seed": 365789,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.23,
+    "wind": true
+  },
+  {
+    "id": 32,
+    "name": "The Light Between",
+    "chapter": "Aurora Grove",
+    "seed": 373708,
+    "targets": [
+      28,
+      28,
+      28
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.255,
+    "wind": true
+  },
+  {
+    "id": 33,
+    "name": "A Ribbon of Stars",
+    "chapter": "Aurora Grove",
+    "seed": 381627,
+    "targets": [
+      32,
+      32,
+      32
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.28,
+    "wind": true
+  },
+  {
+    "id": 34,
+    "name": "Last Light Before Dawn",
+    "chapter": "Aurora Grove",
+    "seed": 389546,
+    "targets": [
+      32,
+      32,
+      32
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.305,
+    "wind": true
+  },
+  {
+    "id": 35,
+    "name": "The Long Embrace",
+    "chapter": "Aurora Grove",
+    "seed": 397465,
+    "targets": [
+      36,
+      36,
+      36
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.33,
+    "wind": true
+  },
+  {
+    "id": 36,
+    "name": "The Woodland Awakes",
+    "chapter": "Aurora Grove",
+    "seed": 405384,
+    "targets": [
+      36,
+      36,
+      36
+    ],
+    "seconds": 130,
+    "moths": 3,
+    "speed": 1.355,
+    "wind": true
+  }
+]
