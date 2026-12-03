@@ -1,0 +1,70 @@
+{
+  "result": "PASS - static exported-byte validation only",
+  "godot": "4.5.1",
+  "pck_version": 3,
+  "pck_entries": 485,
+  "all_entry_checksums_verified": true,
+  "web_threads": false,
+  "required_entries": [
+    "project.binary",
+    "game/catalog.json",
+    "game/levels.json",
+    "platform/config.json",
+    "platform/services.gdc",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "configured_main_scene": "scenes/main.tscn",
+  "unwanted_entries": [],
+  "browser_load_or_gameplay_tested": false,
+  "runtime_json_sha256": {
+    "game/catalog.json": "c4fafadd99d380b75fd4403a5725af906c9a3741e8feb8c994edd60d32c30a31",
+    "game/levels.json": "b741f4c141c71d253cac45e8e55c3ed5c19e5414fa7d87bf89ce037b1b85d779",
+    "platform/config.json": "0aa4dd63ba25624ee682fd9e642552a6f3671650ccd5ab36d9aa4871b8b1f83a"
+  },
+  "packed_audio_resource_count": 11,
+  "audio_playback_or_listening_tested": false,
+  "files": {
+    "index.apple-touch-icon.png": {
+      "bytes": 22264,
+      "sha256": "303031662d6de3949ba05de553bc1fe3cc88b002a471a901a5ae191e67830dca"
+    },
+    "index.audio.position.worklet.js": {
+      "bytes": 2973,
+      "sha256": "be33985bc7160d6bf9646f259cd86b259cd67b02ccb297ee5c44f8ac84327bc8"
+    },
+    "index.audio.worklet.js": {
+      "bytes": 7298,
+      "sha256": "5b476a9c9ce642c0ee4256436d1bc31d9c38f868aca0f9a8e2a57c18d2dec2a3"
+    },
+    "index.html": {
+      "bytes": 5487,
+      "sha256": "45996e90cdc5801e38e8056466b0405938e140524b1b858278e713cfb89a452a"
+    },
+    "index.html.json": {
+      "bytes": 166,
+      "sha256": "2e6410d697668bbf75514c201075db75087f610387ec72184a6822da9e1f5184"
+    },
+    "index.icon.png": {
+      "bytes": 84825,
+      "sha256": "5c8459e642cb08bb1cbcd2b88557a9ba1f64a694bf5a46c5b8689933aa03e6fc"
+    },
+    "index.js": {
+      "bytes": 305185,
+      "sha256": "8a7c7d57f7da69bb71da9de302480b87e4c7ecb467ce643665b4a288683cd18f"
+    },
+    "index.pck": {
+      "bytes": 8762320,
+      "sha256": "0ab261e2b6f2f50f68318f541707fab987fc38c2215246936c2eca9dd9550e5c"
+    },
+    "index.png": {
+      "bytes": 2113722,
+      "sha256": "48b4427643c45bcf0c3a69b50659aa151e7ce6fd6a8d670ca8f17dd23d46ce57"
+    },
+    "index.wasm": {
+      "bytes": 38034280,
+      "sha256": "6498359ba889796a0d95a2f71113ac184badc0f2d84cf28f4103c7e399d2d547"
+    }
+  },
+  "format_reference": "https://github.com/godotengine/godot/blob/4.5.1-stable/core/io/file_access_pack.cpp"
+}

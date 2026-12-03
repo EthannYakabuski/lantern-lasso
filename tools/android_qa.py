@@ -12,7 +12,12 @@ def adb(args,binary=False):
  r=subprocess.run([str(ADB),'-s',SERIAL,*args],stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=90)
  if r.returncode: raise RuntimeError(r.stderr.decode(errors='replace'))
  return r.stdout if binary else r.stdout.decode(errors='replace')
-def observe(): return json.loads(adb(['shell','run-as',PKG,'cat','files/runtime-observation.json']))
+def observe():
+ for attempt in range(8):
+  try: return json.loads(adb(['shell','run-as',PKG,'cat','files/runtime-observation.json']))
+  except json.JSONDecodeError:
+   if attempt==7: raise
+   time.sleep(.05)
 def capture(name):
  data=adb(['exec-out','screencap','-p'],True)
  assert data[:8]==b'\x89PNG\r\n\x1a\n'

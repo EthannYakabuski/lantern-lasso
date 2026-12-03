@@ -1,0 +1,5 @@
+{
+  "checks": 659,
+  "failures": [],
+  "scope": "Headless rules and persistence tests; not native play"
+}

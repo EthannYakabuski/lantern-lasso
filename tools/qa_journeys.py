@@ -6,7 +6,7 @@ OX=float(sys.argv[3]) if len(sys.argv)>3 else 0.0
 OY=float(sys.argv[4]) if len(sys.argv)>4 else 117.0
 def tap(x,y):input_cmd(['tap',str(round(OX+x*S)),str(round(OY+y*S))]);time.sleep(.7)
 def loop(cx,cy,r=78):
- pts=[(round(OX+(cx+r*math.cos(math.tau*i/20))*S),round(OY+(cy+r*math.sin(math.tau*i/20))*S)) for i in range(21)]
+ pts=[(round(OX+(cx+r*math.cos(math.tau*i/8))*S),round(OY+(cy+r*math.sin(math.tau*i/8))*S)) for i in range(9)]
  commands=['input motionevent DOWN %d %d'%pts[0]]+['input motionevent MOVE %d %d'%p for p in pts[1:]]+['input motionevent UP %d %d'%pts[-1]]
  (LOG/('action-'+str(time.time_ns())+'.json')).write_text(json.dumps(dict(kind='ordinary gesture',points=pts)))
  adb(['shell','; '.join(commands)]);time.sleep(.6)

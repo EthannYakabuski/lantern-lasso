@@ -359,7 +359,7 @@ func _load_banner() -> void:
 		_refresh_menu_metrics()
 	listener.on_ad_failed_to_load = func(error: LoadAdError) -> void:
 		if generation == _ad_load_generation:
-			_set_notice("Banner unavailable: " + error.message)
+			pass # Passive banner failures must not interrupt local play.
 	_banner.ad_listener = listener
 	_banner.load_ad(AdRequest.new())
 	_refresh_menu_metrics()
@@ -435,7 +435,7 @@ func request_interstitial_at_transition() -> bool:
 			_ad_diagnostic("interstitial_presented")
 	content.on_ad_dismissed_full_screen_content = func() -> void: _interstitial_closed(token)
 	content.on_ad_failed_to_show_full_screen_content = func(error: AdError) -> void:
-		_set_notice("Interstitial unavailable: " + error.message)
+		_set_notice("The ad could not open. Keep playing.")
 		_interstitial_closed(token)
 	_interstitial.full_screen_content_callback = content
 	fullscreen_pending.emit("interstitial")
@@ -484,7 +484,7 @@ func _ad_load_failed(kind: String, error: LoadAdError, generation: int) -> void:
 		_rewarded_loading = false
 	else:
 		_interstitial_loading = false
-	_set_notice(kind.capitalize() + " unavailable: " + error.message)
+	services_updated.emit() # Passive loads are silent; explicit requests report availability.
 
 func fullscreen_ad_active() -> bool:
 	return _reward_showing or _interstitial_showing or _consent_showing
@@ -537,7 +537,7 @@ func request_rewarded_continue() -> bool:
 			_ad_diagnostic("rewarded_presented")
 	content.on_ad_dismissed_full_screen_content = func() -> void: _rewarded_closed(token)
 	content.on_ad_failed_to_show_full_screen_content = func(error: AdError) -> void:
-		_set_notice("Rewarded ad unavailable: " + error.message)
+		_set_notice("The ad could not open. You can retry for free.")
 		_rewarded_closed(token, true)
 	_rewarded.full_screen_content_callback = content
 	var listener := OnUserEarnedRewardListener.new()

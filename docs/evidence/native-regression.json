@@ -1,0 +1,33 @@
+{
+  "settings_single_tap_persist_restore": true,
+  "privacy_signin_fallback_no_crash": true,
+  "apk_sha256": "6db959553dcbe9df544f48e43576baedfb3b4666b06671d37ef990dcbe228a8e",
+  "closed_touch_win": {
+    "stage": 4,
+    "catches": 24,
+    "score": 1770,
+    "hearts": 3,
+    "time_left": 27.1086143333335,
+    "screenshot_sha256": "85190ab71dec69b947d8971c4cf4537efc17f1497789f954d8f0de5dc8bb038c",
+    "utc": "2026-12-03T20:05:23.806312+00:00"
+  },
+  "actual_android_environment": "Android 11, read-only logical emulator profiles; no physical device claim",
+  "no_save_or_callback_injection": true,
+  "final_phone_lifecycle_and_no_fill": [
+    {
+      "check": "final-native-background-paused",
+      "screen": "pause",
+      "state": "playing",
+      "png_sha256": "a55a6d7c8a752ef9e246d8532d4cc08080ceff1c01f37e82db58ef1d93ac0880",
+      "utc": "2026-12-03T20:11:01.907244+00:00"
+    },
+    {
+      "check": "final-native-reward-unavailable",
+      "screen": "result",
+      "state": "lost",
+      "png_sha256": "a0c736b390cfabf8ca151aae239fa073f532db9f8198c2b0f662f64cac0a6af3",
+      "utc": "2026-12-03T20:11:20.799773+00:00"
+    }
+  ],
+  "three_profiles_all_modes_and_result_back_pass": true
+}

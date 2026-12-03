@@ -34,6 +34,8 @@ See [service setup](docs/PLATFORM_SETUP.md) for the exact configuration points. 
 
 ## Evidence and deliverables
 
+Public source: https://github.com/EthannYakabuski/lantern-lasso . Hosted CI activation is blocked by the existing GitHub credential lacking workflow scope; see [exact status and prepared templates](docs/CI_STATUS.md).
+
 See [verification](docs/VERIFICATION.md) for artifact-specific results and limitations. The illustrated review is `build/site/review/index.html`. Store metadata and genuine screenshots live under `marketing/`. The achievement import ZIP is `marketing/play-games-achievements/lantern-lasso-achievements-google-play.zip`; [schema notes](docs/ACHIEVEMENT_IMPORT.md) explain the naming discrepancy in Google's guides.
 
 Local progress is versioned and validated before committing, with a backup for recovery. Duplicate result settlement, gifts and daily claims are guarded. Completed progress persists; an unfinished glade is not a cloud save and may be lost if the process is killed. Calmer motion is an accessibility option and does not segregate rewards or records. Human difficulty, listening and physical-device checks are distinct from the automated test results.

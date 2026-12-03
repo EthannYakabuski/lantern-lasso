@@ -1,40 +1,33 @@
-# Runtime review log — 3 December 2026
+# Runtime review log - 3 December 2026
 
-The prototype was tested through its Android APK and exported Web entry points. No progress saves or reward callbacks were injected during runtime journeys. Debug observations are read-only and ordinary touch events drive Android play.
+All native journeys use ordinary Android input. No saves, progress or ad callbacks are injected. Debug observations are read-only; the QA reader retries a transient empty JSON read if it overlaps the game's half-second observation write.
 
-## Bugs found and corrected
+## Bugs corrected and retested
 
-- JSON-loaded numbers normalized before progression calculations; model save/reload tests cover this.
-- Exactly closed gestures removed their duplicate terminal point before polygon intersection checks.
-- Duplicate achievement artwork corrected before ZIP validation; all 20 PNGs are distinct.
-- Runtime target counts displayed as integers, with a symmetric HUD margin.
-- Result-screen Back/Escape settles the result before returning home. Removed a drawn-but-inactive Home control on results.
-- Music resumes on focus return outside a paused round.
-- Badge textures retained in a resource cache; transient per-frame resources could disappear before rendering.
-- Trail/journal rows adapt above the native banner reserve; secondary-screen footnotes no longer overlap the Home button.
+JSON numeric normalization; exactly closed polygon duplicate endpoint; duplicate badge art; integer HUD counters; result Back/Escape settlement; music focus return; retained badge texture cache; responsive journal/trail/footer positions; shorter-phone home layout; bounded centered text. Final control regression found touch plus emulated mouse toggling Android settings twice. Both pointing emulations are now explicitly disabled because the game handles touch and mouse directly. Actual single-tap/persist/restore regression passed for all four settings. Passive ad-load failures no longer show raw SDK errors; explicit presentation failures have player-facing notices.
 
-## Observed Android evidence before final presentation rebuild
+The HTML assembler's filename handling and UTF-8 text were repaired before publication. Review artwork, typography and actual phone/10-inch gallery switching were checked in Edge.
 
-Android 11 / Pixel 3a AVD, read-only/no-snapshot, host GPU with GLESDynamicVersion, serial emulator-5570. The initial software/host launches exposed ES2 and failed before Godot startup; enabling the prior proven launch-only ES3 flag resolved this without changing the AVD configuration.
+## Earlier native service and progression journeys
 
-- Actual touch loops completed glades 1 and 2. Three total settled wins; 24 catches, keeper level 2, 132 XP and five campaign stars.
-- Timeout, optional Google rewarded test ad, earned callback, dismissal and explicit paused continuation verified. Twenty-five seconds restored; the continued first glade won.
-- Google banner shown on menus. A Google interstitial test ad presented after the third settled round, at the home transition; dismissal returned home.
-- All six secondary menus opened and returned. Daily gift added 40 dew once; repeated tap added none. A 120-dew equipment upgrade succeeded. Force-stop/relaunch retained the same progression and currency.
-- Receipts bind screenshots to installed APK SHA-256. Earlier artifacts are diagnostic evidence, not final store screenshots.
+Android 11, read-only Pixel 3a AVD, host GPU with launch-only GLESDynamicVersion, serial emulator-5570. Initial ES2 launches failed before game startup; the previously proven launch flag resolved ES3 support without editing persistent AVD configuration.
 
-## Observed Web evidence
+Earlier APKs completed glades 1-3, showed actual Google test banner/rewarded/interstitial ads, earned and dismissed a rewarded continuation before explicit Resume, and showed the interstitial after the third settled round. Gift +40 once, a 120-dew upgrade and force-stop persistence passed. APK 985448607c5b63b742a60c11b05e9ce935c4027a7a9bee9a33ecb50f9d697b47 passed glade 3, Back settlement, background pause, offline unavailable reward, daily-goal +80 once and all three local board fallback buttons. These are pre-input-correction service/progression evidence, not the final screenshot artifact.
 
-Windows Microsoft Edge, local HTTP /play/ entry. Generated loading art and game rendered. Start, an invalid straight drag, pause, finish, result, home, daily gift and actual browser Refresh exercised. An unavailable rewarded-ad request granted no reward and left free retry available. The 40-dew gift survived Refresh (80 to 120 dew). The exposed native browser API supports only straight drags; a successful closed mouse loop was not verified there. Android closed-loop play was verified separately. Audio-playing state observed; subjective listening is not claimed.
+## Corrected final native artifact
+
+APK SHA-256: 6db959553dcbe9df544f48e43576baedfb3b4666b06671d37ef990dcbe228a8e.
+
+All four settings toggled exactly once, survived restart and were restored. Offline privacy and PGS sign-in controls returned safely. A closed-touch glade-4 win gathered 24 fireflies for 1770 score, three stars and three intact hearts, with 27.1 seconds left. Saved totals reached four campaign glades, ten stars, 370 dew and 300 XP. An earlier slow 20-sample ADB gesture attempt timed out; reducing ordinary gesture samples to eight removed command-launch overhead without changing rules, timer or state. Model solvability and human difficulty remain distinct.
+
+Store captures are six actual screens per logical profile: phone 1080x1920, tablet-7 1200x1920 and tablet-10 1600x2560. See provenance JSON for final binary binding. They are not physical-device tests; opaque RGBA pixels are losslessly encoded to RGB with equality verification.
+
+## Web evidence
+
+Windows Edge at local HTTP /play/: loading art and game rendered; start, invalid straight drag, pause, finish, result, home, gift, unavailable reward and actual Refresh exercised. Gift persisted (80 to 120 dew). Four journal pages rendered all 20 badges after caching fix. PGS fallback appeared. Final corrected PCK 0ab261e2b6f2f50f68318f541707fab987fc38c2215246936c2eca9dd9550e5c loaded and a single mouse music toggle changed ON to OFF and back. Audio-playing state observed; subjective listening is not claimed. The available native browser API only supports straight drags, so successful closed mouse-loop capture was not verified. Android closed-loop play was verified.
 
 ## Limits
 
-Production IDs/backend, regional consent variants, physical-device performance, Play-delivered AAB and human difficulty/listening remain unverified. The prototype has local persistence and pending achievement/score submissions, not cloud save synchronization. Full campaign solvability is model-tested; all 36 stages were not individually played on a device. No Play publication or achievement import.
+Production IDs/backend, regional consent variants, production signing, Play-delivered AAB, physical-device performance and human difficulty/listening remain unverified. Local persistence and pending score/achievement submissions are implemented, not cloud save synchronization. All 36 stages passed baseline model solvability; not all were individually played on device. No Play publication or achievement import. Hosted CI is blocked by existing OAuth workflow scope; public source and inactive templates are published, active workflows retained locally.
 
-## Final APK regression evidence
-
-Final APK SHA-256: 985448607c5b63b742a60c11b05e9ce935c4027a7a9bee9a33ecb50f9d697b47. Home controls now fit above the banner reserve on shorter phones; centered labels shrink to their available width. Final actual journal and home captures show the corrected layout and cached badges. Ordinary glade-3 loops gathered eight fireflies; the connection interruption ended the QA driver and the round timed out. Back then paid exactly once. Offline restart preserved the same state. Background/resume and unavailable-reward assertions passed on the final binary. Final store captures use this binary, distinct from earlier successful rewarded/interstitial journeys.
-Final Web presentation export (PCK SHA-256 7b5d92a8d572f3d3bf8de4ebe45ef9d3b449c64bdc807dd4bf1f19b057b43232) was reloaded through Edge's actual toolbar Refresh. The final home screen rendered correctly and retained the 120-dew browser profile.
-Final successful native regression: ordinary closed touch gestures completed glade 3 on the final APK at the 10-inch logical profile. Twelve catches, 1080 score, three hearts, two stars and 18.97 seconds remaining. Result settled to 200 dew, 196 XP, three completed campaign glades and seven total stars. Screenshot receipt `build/qa/touch-win-3.json` binds the win to the final APK. The interrupted earlier attempt remains documented.
-
-All 18 actual store screenshots passed RGB dimensions/CRC/hash provenance validation and pixel-equality conversion. HTML review was opened in Edge: title/key art, typography, real phone gallery and switching to the 10-inch gallery rendered correctly. Review assembler filename handling and UTF-8 text were repaired before publication.
+Minor presentation limitation: long optional service notices are shortened to 65 characters; the unconfigured-Play-Games notice can end mid-sentence. Its first sentence and the persistent local-progress footer communicate the fallback. This does not block local play, records or settings.
